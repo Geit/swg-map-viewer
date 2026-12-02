@@ -13,7 +13,7 @@
     "eslint-plugin-promise": "7.3.0",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.14.0",
+    "globals": "17.15.0",
     "prettier": "3.10.1",
     "rimraf": "6.1.4",
     "sharp": "^0.35.3",
