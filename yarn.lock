@@ -1429,9 +1429,9 @@
     "@mui/utils" "^9.6.0"
 
 "@mui/x-tree-view@^9.9.0":
-  version "9.19.0"
-  resolved "https://registry.yarnpkg.com/@mui/x-tree-view/-/x-tree-view-9.19.0.tgz#b5530d4cc1e76365b7904537d70eadcfbf0300e2"
-  integrity sha512-Lzwx21M/BA0r7YJEzQJqJZNgJtb/aDMDzUnhBoifZ/GUOb81Qx4+xhLmkFdjMpphwd+KNuTV2mZnmwYFao8iSQ==
+  version "9.20.0"
+  resolved "https://registry.yarnpkg.com/@mui/x-tree-view/-/x-tree-view-9.20.0.tgz#8c8ff085b1bfd727d34696f6a6937a505e62f266"
+  integrity sha512-GMsDqIuMPZJfQPsNsR2j9HKUHEyddTs4n1/aju224SATo1IIZQTmN48jJpDrS3KLGpO7r3m5GD2QeH6TsDqWQQ==
   dependencies:
     "@babel/runtime" "^7.29.7 || ^8.0.0"
     "@base-ui/utils" "^0.5.0"
